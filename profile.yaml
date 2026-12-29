@@ -1,0 +1,10 @@
+name: TÍRALE PR
+bio: Puerto Rican social network with short video, live streams, messages, classifieds and creator tools for the whole world.
+avatar: https://tiralepr.com/assets/logo-tirale-limpio.png
+website: https://tiralepr.com
+location: Puerto Rico
+links:
+  - label: Website
+    url: https://tiralepr.com
+  - label: GitHub
+    url: https://github.com/shaseypr/tirale-pr
