@@ -1,6 +1,6 @@
 ---
 title: TÍRALE PR
-tagline: Puerto Rican social network: short video, live, messages, classifieds and creator tools.
+tagline: Puerto Rican social network with short video, live streams, messages and creator tools.
 icon: https://tiralepr.com/assets/logo-tirale-limpio.png
 screenshots: [https://tiralepr.com/assets/logo-tirale-limpio.png]
 category: Social Networking
