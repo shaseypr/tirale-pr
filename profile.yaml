@@ -1,10 +1,17 @@
 name: TÍRALE PR
-bio: Puerto Rican social network with short video, live streams, messages, classifieds and creator tools for the whole world.
+bio: Puerto Rican social network with short video, live streams, messages, classifieds and creator tools.
 avatar: https://tiralepr.com/assets/logo-tirale-limpio.png
-website: https://tiralepr.com
 location: Puerto Rico
+website: https://tiralepr.com
+email: tiralepr@proton.me
 links:
-  - label: Website
-    url: https://tiralepr.com
-  - label: GitHub
-    url: https://github.com/shaseypr/tirale-pr
+  Website: https://tiralepr.com
+  GitHub: https://github.com/shaseypr/tirale-pr
+about: |
+  TÍRALE PR is a free Android social network made in Puerto Rico for the whole world.
+
+  ## What it offers
+
+  - Short video, reels and posts
+  - Live streaming and messages
+  - Free classifieds and creator tools
