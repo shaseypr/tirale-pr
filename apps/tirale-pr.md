@@ -1,29 +1,20 @@
 ---
-name: TÍRALE PR
-tagline: Puerto Rican social network with short video, live streams, messages, classifieds and creator tools.
+title: TÍRALE PR
+tagline: Puerto Rican social network: short video, live, messages, classifieds and creator tools.
 icon: https://tiralepr.com/assets/logo-tirale-limpio.png
-screenshots:
-  - https://tiralepr.com/assets/logo-tirale-limpio.png
-categories:
-  - Social Networking
-  - Communication
-  - Entertainment
+screenshots: [https://tiralepr.com/assets/logo-tirale-limpio.png]
+category: Social Networking
+featured: true
 platforms:
-  - android
+  Android: https://github.com/shaseypr/tirale-pr/releases/download/v1.0/tirale-pr-1.0.apk
 website: https://tiralepr.com
+source: https://github.com/shaseypr/tirale-pr
 license: Proprietary
 price: free
 version: "1.0"
-downloads:
-  - label: Download APK v1.0
-    url: https://github.com/shaseypr/tirale-pr/releases/download/v1.0/tirale-pr-1.0.apk
-    platform: android
-    type: apk
 links:
-  - label: Website
-    url: https://tiralepr.com
-  - label: GitHub releases
-    url: https://github.com/shaseypr/tirale-pr/releases
+  Website: https://tiralepr.com
+  GitHub releases: https://github.com/shaseypr/tirale-pr/releases
 ---
 
 TÍRALE PR is a free Android social network made in Puerto Rico for the whole world. It brings short video, live streaming, posts, messages, community and creator tools together in one platform, so people can create, connect and grow an audience wherever they are.
